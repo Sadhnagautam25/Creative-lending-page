@@ -1,0 +1,137 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+#container {
+  background-color: #ab8e97;
+  max-width: 100vw;
+  height: 100vh;
+}
+
+.style-container {
+  max-width: 85%;
+  height: 90%;
+  background-color: #fff;
+  display: flex;
+  transform: translate(9%, 5%);
+  overflow: hidden;
+}
+
+#box-1 {
+  width: 22%;
+  height: 100%;
+  background-color: #bfa5ab;
+}
+
+#box-2 {
+  width: 70%;
+  height: 100%;
+  background-color: rgb(156, 167, 134);
+  background: url(https://images.unsplash.com/photo-1598904328978-8d9d8dba6453?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: all 4s ease-in-out;
+  
+}
+
+#box-2:hover{
+ background-size: contain;
+ 
+}
+
+#box-3 {
+  width: 8%;
+  height: 100%;
+  background-color: #bfa5ab;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  background-color: #37282596;
+  transition: all 1s ease-in-out;
+}
+
+.overlay:hover{
+ background-color: #463f3e43;
+}
+
+.smll-img {
+  width: 15%;
+  height: 350px;
+  background: url(https://images.unsplash.com/photo-1652268088379-188aae9df996?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  top: 30%;
+  right: 4%;
+  cursor: pointer;
+
+}
+
+.smll-img:hover{
+    box-shadow: 0px 0px 5px gray;
+}
+
+.text-sec {
+  width: 30%;
+  height: 350px;
+  position: absolute;
+  transform: translate(10%, 60%);
+}
+
+
+.text-sec h1 {
+  font-size: 75px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  color: white;
+  line-height: 60px;
+  text-transform: uppercase;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.rotate-text {
+  position: absolute;
+  font-size: 65px;
+  font-family: sans-serif;
+  font-weight: 900;
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: white;
+  color: transparent;
+  transform: rotate(90deg);
+  transform-origin: 0%;
+  letter-spacing: 5px;
+  right: -47%;
+  top: -10%;
+  z-index: 1;
+}
+
+.logo-sec {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 145px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+ background: url(https://template.canva.com/EAE1YAgPM_U/1/0/400w-R-Meu_EcnME.jpg);
+ background-size: cover;
+ background-position: center; 
+ 
+}
+
+.heading{
+  color: white;
+  letter-spacing: 4px;
+}
+
